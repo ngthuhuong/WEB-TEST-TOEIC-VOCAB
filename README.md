@@ -8,9 +8,9 @@
 
 ## 2. CHẠY ỨNG DỤNG
 Mở **Terminal** (trên Mac) hoặc **CMD/PowerShell** (trên Windows) và chạy lệnh sau:
-
+```bash
 streamlit run app.py
 
-```bash
+
 
 
