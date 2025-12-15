@@ -6,8 +6,11 @@
 - Máy tính đã cài đặt **Python** (phiên bản 3.8 trở lên).
 - Hệ điều hành: Windows, macOS, hoặc Linux đều được.
 
-## 2. Cài đặt thư viện (Chỉ cần làm 1 lần đầu)
+## 2. CHẠY ỨNG DỤNG
 Mở **Terminal** (trên Mac) hoặc **CMD/PowerShell** (trên Windows) và chạy lệnh sau:
 
+streamlit run app.py
+
 ```bash
-pip install streamlit pandas openpyxl
+
+
